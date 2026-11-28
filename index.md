@@ -6,7 +6,7 @@
 
 主に再生可能エネルギー貯蔵について研究しています。また、量子電子顕微鏡、大気圧プラズマに関する研究も行っています。
 
-<h1 style="text-align: center;"># Research</h1>
+# Research
 
 <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px;">
   <img src="/images/liquidlevelgauge2.png" alt="新型液面計" style="width: 400px; height: auto; flex-shrink: 0;">
