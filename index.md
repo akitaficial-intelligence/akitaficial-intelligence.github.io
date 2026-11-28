@@ -1,6 +1,9 @@
 # 自然エネルギー応用工学研究室
 
+![きれいな鳥海山が見えます](/images/picture_chokai.png)
+
 # Research
+![研究の一例](/images/labopict.png)
 
 主に再生可能エネルギーについて研究しています。
 
@@ -11,4 +14,3 @@
 # News
 
 
-![きれいな鳥海山が見えます](picture_chokai.png)
